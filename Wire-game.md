@@ -6,5 +6,6 @@ The wire game is the easiest of the 3. Pick one of 4 wires to cut, you have 2 tr
 
 ![Screenshot 2024-06-04 130240](https://github.com/Homestead-High-School/personal-project-pbfihy/assets/163141857/ae263fe1-64f3-4b31-b3ca-837bd7a021fb)
 
+![Screenshot 2024-06-04 130840](https://github.com/Homestead-High-School/personal-project-pbfihy/assets/163141857/b4acd083-8fe8-440e-9351-47416f1c7259)
 
 
