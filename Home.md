@@ -1,7 +1,7 @@
 Welcome to the personal-project-Patrick Brown wiki!
 
 ## Table Of Contents
-| Day |  Title |
+|  Title |
 |-----|--------|
 |  0  | [Table Of Contents](https://github.com/Homestead-High-School/personal-project-JMalland/wiki#table-of-contents)  |
 |  1  |  [Week 1](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Week-1)  |
