@@ -5,4 +5,4 @@ Welcome to the personal-project-Patrick Brown wiki!
 |-----|--------|
 |  0  | [Table Of Contents](https://github.com/Homestead-High-School/personal-project-JMalland/wiki#table-of-contents)  |
 |  1  |  [Tutorial](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Week-1)  |
-|  2 ~ 5  |  [Board GUI Structure](https://github.com/Homestead-High-School/personal-project-JMalland/wiki/Day-02-~-Day-05:-Board-GUI-Structure-&-Custom-Classes#board-gui-structure)  |
+|  2  |  [Creating the game](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Week-2)  |
