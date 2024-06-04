@@ -1,6 +1,6 @@
 **Learning how to use GODOT game engine**
 
-Worked through the Godot About section learning how the node and scene systems work. Followed by working through the Introduction, Step by Step, and First 2D game sections. Took about a week to finish the tutorial project which was a dodge the enemys
+Worked through the Godot About section learning how the node and scene systems work. Followed by working through the Introduction, Step by Step, and First 2D game sections. Took about a week to finish the tutorial project which was a dodge the enemies.
 
 
 ![Screenshot 2024-06-04 082108](https://github.com/Homestead-High-School/personal-project-pbfihy/assets/163141857/9d81f8ba-dc82-475a-a4a5-5689069ee286)
