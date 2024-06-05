@@ -12,3 +12,10 @@ Welcome to the personal-project-Patrick Brown wiki!
 |  -  |  [Timer](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Timer)  |
 |  -  |  [Win/Lose](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Win-and-Lose)  |
 |  -  |  [Art](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Art) |
+
+
+Overall thoughts:
+   I am happy with my game but I would have liked more time to work on it. Between starting later because I was still working on the last lab and I missed some days floor my sisters graduation. As mentioned through out the wiki, there are somethings I would have liked to figure out but over all I achieved most of what I wanted to and was not very rushed. Looking big picture, I learned python
+
+
+
