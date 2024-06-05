@@ -15,7 +15,7 @@ Welcome to the personal-project-Patrick Brown wiki!
 
 
 Overall thoughts:
-   I am happy with my game but I would have liked more time to work on it. Between starting later because I was still working on the last lab and I missed some days floor my sisters graduation. As mentioned through out the wiki, there are somethings I would have liked to figure out but over all I achieved most of what I wanted to and was not very rushed. Looking big picture, I learned python
+   I am happy with my game but I would have liked more time to work on it. Between starting later because I was still working on the last lab and I missed some days floor my sisters graduation. As mentioned through out the wiki, there are somethings I would have liked to figure out but over all I achieved most of what I wanted to and was not very rushed. Looking big picture, I learned how Node and Scenes work. I also learned python(relearned) to do most of the code. I also learned how to use MS paint probably the most valuable skill a person can have.
 
 
 
