@@ -11,3 +11,4 @@ Welcome to the personal-project-Patrick Brown wiki!
 |  -  |  [Password game](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Password-game)  |
 |  -  |  [Timer](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Timer)  |
 |  -  |  [Win/Lose](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Win-and-Lose)  |
+|  -  |  [Art](https://github.com/Homestead-High-School/personal-project-pbfihy/wiki/Art) |
